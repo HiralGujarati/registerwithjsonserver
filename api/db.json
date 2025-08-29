@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": "3935",
+      "fullName": "hiral ",
+      "email": "hiralgujarati6539@gmail.com",
+      "password": "123456",
+      "confirmPassword": "123456"
+    },
+    {
+      "id": "92f6",
+      "fullName": "diya",
+      "email": "diya123@gmail.com",
+      "password": "123789",
+      "confirmPassword": "123789"
+    },
+    {
+      "id": "f73f",
+      "fullName": "hetvi",
+      "email": "hetvichauhan5@gmail.com",
+      "password": "123456",
+      "confirmPassword": "123456"
+    },
+    {
+      "id": "9ecc",
+      "fullName": "jandkndn",
+      "email": "abc@gmail.com",
+      "password": "456456",
+      "confirmPassword": "456456"
+    },
+    {
+      "id": "fcab",
+      "fullName": "hiral ",
+      "email": "hiralgujarati6539@gmail.com",
+      "password": "123456789hiral",
+      "confirmPassword": "123456789hiral"
+    }
+  ]
+}
